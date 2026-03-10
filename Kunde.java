@@ -3,16 +3,20 @@ package swp_2.oop.onlineshop;
 public class Kunde {
     private String vorname;
     private String nachname;
-    private String anschrift;
+    private String adresse;
 
 
 
-    public void kundenProfilAnzeigen(String vorname, String nachname, String anschrift) {
-        System.out.printf("Der Kunde heißt %d %d %d", vorname, nachname, anschrift);
+    public void kundenProfilAnzeigen() {
+        System.out.printf("Kundendaten /n");
+        System.out.printf("----------------------------%n");
+        System.out.printf("Vorname %d /n", vorname);
+        System.out.printf("Nachname: &d /n", nachname);
+        System.out.printf("Adresse: %d /n", adresse);
     }
 
-    public Kunde (String vorname,String nachname, String anschrift){
-        this.anschrift = anschrift;
+    public Kunde (){
+        this.adresse = adresse;
         this.nachname = nachname;
         this.vorname = vorname;
     }
